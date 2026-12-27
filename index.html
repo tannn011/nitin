@@ -4,114 +4,357 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nitin Kadam Presents Fusion Musical Group</title>
-<meta name="claude:search" content="A landing page for singer Nitin Kadam and Fusion Musical Group. Guests request a song (farmaish) on WhatsApp, give a UPI tip, call for bookings and follow on YouTube, Facebook and Instagram. Navy and gold stage look.">
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="description" content="Request your favourite Hindi and Marathi song (farmaish) on WhatsApp, tip Nitin Kadam on UPI, book Fusion Musical Group for your event, and follow the music on YouTube, Facebook and Instagram.">
+<meta name="theme-color" content="#160a2e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nitin Kadam Presents Fusion Musical Group">
+<meta property="og:description" content="Hindi and Marathi songs of 3 generations, from 1970 till now. Send your farmaish, tip on UPI, or book the group for your event.">
+<meta property="og:image" content="https://tannn011.github.io/nitin/photo.jpg">
+<link rel="icon" href="photo.jpg">
+<link rel="preload" as="image" href="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600;1,9..144,700&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;box-sizing:border-box;--ink:#2a1650;--pink:#e5246f;--orange:#ff8a1f;--sun:#ffd23f;--violet:#6c3bd1;--mute:#5d4f7a;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-bottom:90px}
-body{margin:0;background:linear-gradient(170deg,#fff6d8,#ffe4ef 35%,#efe6ff 70%,#fff6d8);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;text-align:center}
-main{max-width:620px;margin:auto;padding-bottom:100px}
-img{max-width:100%;display:block}
-section{margin:22px 14px;padding:28px 20px;border-radius:28px}
-.hero{position:relative;margin-top:0;padding-bottom:0}
-.stage{position:relative;width:250px;height:250px;margin:0 auto 16px}
-.stage::before{content:"";position:absolute;inset:-12px;border-radius:50%;background:conic-gradient(var(--pink),var(--orange),var(--sun),var(--violet),var(--pink));animation:spin 12s linear infinite}
-.face{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:7px solid #fff}
+:root{
+  color-scheme:dark;
+  --ink:#160a2e; --plum:#24103d; --plum2:#31135a;
+  --gold:#f5c451; --gold2:#ffdf8e; --pink:#ff4d8d; --orange:#ff8a3d;
+  --text:#fff8ec; --muted:#cfc3e8; --faint:#a99bc9;
+  --card:rgba(38,20,72,.72); --card-line:rgba(245,196,81,.22);
+  --radius:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{
+  margin:0; color:var(--text); text-align:center;
+  font:400 17px/1.55 Mukta,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--ink); overflow-x:hidden;
+}
+/* Stage backdrop: banner photo under a deep plum wash + spotlights */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-2;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(255,77,141,.34), transparent 60%),
+    radial-gradient(900px 600px at 85% 30%, rgba(108,59,209,.30), transparent 62%),
+    linear-gradient(180deg, rgba(18,7,38,.82), rgba(18,7,38,.94) 55%, rgba(12,5,26,.97)),
+    url("banner.jpg") center top/cover no-repeat;
+  transform:scale(var(--zoom,1)); transform-origin:50% 0;
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    conic-gradient(from 180deg at 50% -6%, transparent 44%, rgba(255,223,142,.10) 49%, transparent 54%),
+    radial-gradient(ellipse at 50% 0%, rgba(255,223,142,.14), transparent 55%);
+}
+main{max-width:640px; margin:0 auto; padding:14px 14px 118px}
+img{max-width:100%; display:block}
+h1,h2{font-family:Fraunces,Georgia,serif; margin:0; line-height:1.12; font-weight:700}
+h2{font-size:1.85rem; letter-spacing:.01em}
+p{margin:8px 0 0; color:var(--muted)}
+.eyebrow{
+  display:inline-block; font-size:.78rem; font-weight:800; letter-spacing:.22em;
+  text-transform:uppercase; color:var(--gold); margin-bottom:8px;
+}
+section,.hero,footer{
+  margin-top:22px; padding:30px 22px; border-radius:var(--radius);
+  background:linear-gradient(165deg, rgba(255,255,255,.075), rgba(255,255,255,.03));
+  border:1px solid var(--card-line);
+  box-shadow:0 24px 50px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.08);
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+}
+:focus-visible{outline:3px solid var(--gold); outline-offset:3px; border-radius:8px}
+::selection{background:var(--gold); color:var(--ink)}
+
+/* ---------- Hero ---------- */
+.hero{margin-top:6px; padding:34px 22px 28px; position:relative; overflow:hidden}
+.hero::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(420px 220px at 50% 0%, rgba(245,196,81,.20), transparent 70%);
+}
+.live-badge{
+  position:relative; display:inline-flex; align-items:center; gap:8px;
+  padding:7px 16px; border-radius:999px; font-size:.8rem; font-weight:800;
+  letter-spacing:.18em; text-transform:uppercase; color:var(--gold2);
+  border:1px solid var(--card-line); background:rgba(22,10,46,.55);
+}
+.live-badge i{
+  width:9px; height:9px; border-radius:50%; background:#ff5470;
+  box-shadow:0 0 0 0 rgba(255,84,112,.6); animation:pulse 1.8s ease-out infinite;
+}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,84,112,0)}100%{box-shadow:0 0 0 0 rgba(255,84,112,0)}}
+.stage{position:relative; width:236px; height:236px; margin:24px auto 20px}
+.stage::before{
+  content:""; position:absolute; inset:-13px; border-radius:50%;
+  background:conic-gradient(var(--pink),var(--orange),var(--gold),var(--plum2),var(--pink));
+  animation:spin 14s linear infinite;
+}
+.stage::after{
+  content:""; position:absolute; inset:-13px; border-radius:50%;
+  box-shadow:0 24px 60px rgba(255,77,141,.35);
+}
 @keyframes spin{to{transform:rotate(1turn)}}
-.eq{display:flex;gap:5px;justify-content:center;align-items:flex-end;height:30px;margin:10px 0}
-.eq i{width:6px;height:100%;border-radius:4px;background:var(--pink);transform-origin:bottom;animation:beat .9s ease-in-out infinite alternate}
-.eq i:nth-child(3n){background:var(--orange);animation-delay:-.6s}.eq i:nth-child(3n+1){background:var(--violet);animation-delay:-.3s}
+.face{
+  position:relative; z-index:1; width:100%; height:100%; border-radius:50%;
+  object-fit:cover; border:7px solid #fff6e3;
+}
+.hero h1{position:relative; font-size:2.9rem; font-style:italic;
+  background:linear-gradient(92deg,#fff3d6,#f5c451 55%,#ff9d5c);
+  -webkit-background-clip:text; background-clip:text; color:transparent}
+.group{position:relative; font-weight:800; font-size:1.28rem; color:var(--text); margin-top:6px; letter-spacing:.02em}
+.tagline{position:relative; max-width:440px; margin:10px auto 0; color:var(--muted); font-size:1.02rem}
+.chips{position:relative; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:18px}
+.chips span{
+  padding:7px 14px; border-radius:999px; font-size:.86rem; font-weight:700; color:var(--gold2);
+  border:1px solid rgba(245,196,81,.35); background:rgba(245,196,81,.08);
+}
+.eq{display:flex; gap:5px; justify-content:center; align-items:flex-end; height:28px; margin-top:20px; position:relative}
+.eq i{width:6px; height:100%; border-radius:4px; background:linear-gradient(180deg,var(--gold),var(--pink));
+  transform-origin:bottom; animation:beat .9s ease-in-out infinite alternate}
+.eq i:nth-child(3n){animation-delay:-.6s}.eq i:nth-child(3n+1){animation-delay:-.3s;background:linear-gradient(180deg,var(--gold2),var(--orange))}
 @keyframes beat{from{transform:scaleY(.25)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
-h1,h2{font-family:Pacifico,cursive;font-weight:400;margin:0 0 8px;line-height:1.35}
-h1{font-size:2.8rem;color:var(--pink)}h2{font-size:2rem;color:var(--violet)}
-p{margin:6px 0 14px;color:var(--mute)}
-.group{font-weight:800;font-size:1.4rem;color:var(--ink);margin:0}
-.banner{width:100%;border-radius:20px;border:6px solid #fff;box-shadow:0 14px 30px #6c3bd13d}
-.card,.panel{background:#fff;box-shadow:0 14px 34px #6c3bd124}
-.btn{display:block;width:100%;padding:14px;margin-top:12px;border:0;border-radius:50px;font:800 1.05rem Mukta,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:#f0eaff;color:var(--violet)}
-.send,.solid{background:linear-gradient(90deg,#c9145a,#d9480f);color:#fff;font-size:1.2rem;box-shadow:0 8px 20px #e5246f55}
-label{display:block;text-align:left;font-weight:600;margin-top:12px}
-input{width:100%;padding:13px 18px;margin-top:4px;border-radius:16px;border:2px solid #e3d8fb;background:#fdfbff;color:var(--ink);font:inherit}
-:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
-.qr{width:270px;margin:0 auto;border-radius:20px;border:4px solid var(--sun)}
-.err{color:#b3143c;min-height:1.5em;margin:8px 0 0}
-.yt{background:#d60000;color:#fff}.fb{background:#1463d8;color:#fff}.ig{background:linear-gradient(90deg,#7b2cbf,#d6246e,#d95d0f);color:#fff}
-footer{padding:14px 20px}
-a.tel{color:var(--pink);font-size:1.7rem;font-weight:800}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fffffff2;box-shadow:0 -6px 20px #2a16501f}
-nav a{flex:1;max-width:190px;padding:11px 4px;border-radius:50px;font-weight:800;text-decoration:none;background:#f0eaff;color:var(--violet)}
-nav a.main{background:#c9145a;color:#fff}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#fff6e8a6,#ffe4efa6),url(banner.jpg) center/cover no-repeat;transform:scale(var(--zoom,1))}
-body{background:#fff3e8}
-.hero,footer{background:#ffffffe6}
-.hero{margin-top:14px;padding-bottom:20px}
-footer{margin:22px 14px;border-radius:28px}
-.reveal{opacity:0;transform:translateY(60px) scale(.94);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.9,.3,1.3)}
-.reveal.show{opacity:1;transform:none}
+.hero-cta{position:relative; display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:20px}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  width:100%; padding:15px 22px; margin-top:12px; border:0; border-radius:999px;
+  font:800 1.02rem Mukta,system-ui,sans-serif; text-decoration:none; cursor:pointer;
+  color:var(--plum); background:rgba(255,248,236,.10); border:1px solid rgba(255,248,236,.22);
+  transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.btn:hover{transform:translateY(-2px); filter:brightness(1.08)}
+.btn:active{transform:translateY(0) scale(.99)}
+.btn svg{width:20px; height:20px; flex:none}
+.btn.primary{
+  background:linear-gradient(92deg,#e5246f,#ff7a1f); color:#fff; font-size:1.14rem;
+  box-shadow:0 14px 32px rgba(229,36,111,.42), inset 0 1px 0 rgba(255,255,255,.35);
+}
+.btn.gold{background:linear-gradient(92deg,#f5c451,#ffb03a); color:#3a2100; border-color:transparent;
+  box-shadow:0 14px 30px rgba(245,196,81,.30)}
+.btn.ghost{width:auto; padding:12px 22px}
+.hero-cta .btn{width:auto}
+
+/* ---------- Farmaish form ---------- */
+.steps{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin:18px 0 6px}
+.step{display:flex; align-items:center; gap:8px; font-size:.88rem; font-weight:700; color:var(--muted)}
+.step b{
+  width:24px; height:24px; border-radius:50%; display:grid; place-items:center; flex:none;
+  background:linear-gradient(135deg,var(--gold),var(--orange)); color:#3a2100; font-size:.82rem;
+}
+.step:not(:last-child)::after{content:"›"; color:var(--faint); font-size:1.1rem; margin-left:4px}
+label{display:block; text-align:left; font-weight:700; margin-top:16px; color:var(--text)}
+label .opt{color:var(--faint); font-weight:600; font-size:.88rem}
+input{
+  width:100%; padding:14px 18px; margin-top:6px; border-radius:16px;
+  border:1.5px solid rgba(207,195,232,.35); background:rgba(12,5,26,.55);
+  color:var(--text); font:500 1.02rem Mukta,system-ui,sans-serif;
+  transition:border-color .18s ease, box-shadow .18s ease;
+}
+input::placeholder{color:#8d7fb5}
+input:focus{outline:none; border-color:var(--gold); box-shadow:0 0 0 4px rgba(245,196,81,.18)}
+.err{color:#ff8fab; min-height:1.45em; margin:8px 2px 0; font-weight:700; text-align:left}
+.shake{animation:shake .4s ease}
+@keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.hint{font-size:.92rem; color:var(--faint); margin-top:12px}
+
+/* ---------- Tip ---------- */
+.qr-wrap{
+  width:min(270px,78%); margin:20px auto 4px; padding:14px; border-radius:24px;
+  background:#fffdf6; box-shadow:0 18px 40px rgba(0,0,0,.4);
+}
+.qr{width:100%; border-radius:12px}
+.upi-id{
+  display:block; margin-top:14px; font-weight:800; letter-spacing:.02em; color:var(--gold2);
+  word-break:break-all;
+}
+.copied-msg{min-height:1.4em; color:#7be3a2; font-weight:700; margin-top:4px}
+
+/* ---------- Card / follow / footer ---------- */
+.card-photo{border-radius:18px; overflow:hidden; border:1px solid var(--card-line); box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.card-photo img{width:100%; transition:transform .5s ease}
+.card-photo:hover img{transform:scale(1.03)}
+.tap-hint{font-size:.9rem; color:var(--faint); margin-top:12px; font-weight:600}
+.social-row{display:grid; gap:0}
+.btn.yt{background:#d60000; color:#fff; border-color:transparent; box-shadow:0 12px 26px rgba(214,0,0,.35)}
+.btn.fb{background:#1463d8; color:#fff; border-color:transparent; box-shadow:0 12px 26px rgba(20,99,216,.35)}
+.btn.ig{background:linear-gradient(92deg,#7b2cbf,#d6246e 55%,#d95d0f); color:#fff; border-color:transparent; box-shadow:0 12px 26px rgba(214,36,110,.35)}
+footer .tel{
+  display:block; margin-top:8px; color:var(--gold2); text-decoration:none;
+  font-family:Fraunces,Georgia,serif; font-size:2rem; font-weight:700; letter-spacing:.02em;
+}
+footer .tel:hover{text-decoration:underline; text-underline-offset:6px}
+
+/* ---------- Bottom nav ---------- */
+nav{
+  position:fixed; bottom:0; left:0; right:0; z-index:10;
+  display:flex; gap:8px; justify-content:center;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+  background:rgba(18,7,38,.88); border-top:1px solid var(--card-line);
+  box-shadow:0 -10px 30px rgba(0,0,0,.45);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+}
+nav a{
+  flex:1; max-width:200px; padding:11px 6px; border-radius:999px;
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  font-weight:800; font-size:.95rem; text-decoration:none;
+  background:rgba(255,248,236,.09); color:var(--text); border:1px solid rgba(255,248,236,.14);
+}
+nav a svg{width:18px; height:18px; flex:none}
+nav a.main{background:linear-gradient(92deg,#e5246f,#ff7a1f); color:#fff; border-color:transparent;
+  box-shadow:0 10px 24px rgba(229,36,111,.4)}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal{opacity:0; transform:translateY(44px) scale(.97);
+  transition:opacity .7s ease, transform .7s cubic-bezier(.2,.9,.3,1.25)}
+.reveal.show{opacity:1; transform:none}
+[hidden]{display:none !important}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important; transition:none !important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1; transform:none}
+}
+@media (max-width:480px){
+  .stage{width:205px; height:205px}
+  .hero h1{font-size:2.45rem}
+  h2{font-size:1.62rem}
+  nav a{font-size:.86rem}
+}
 </style>
+<noscript><style>#tip{display:block !important}</style></noscript>
 </head>
 <body>
 <main>
-<section class="hero">
-  <div class="stage"><img class="face" src="photo.jpg" alt="Nitin Kadam holding a microphone"></div>
-  <h1>Nitin Kadam</h1>
-  <p class="group">Fusion Musical Group</p>
-  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <p>Hindi and Marathi songs of 3 generations, from 1970 till now</p>
-</section>
 
-<section class="panel" id="farmaish">
-  <h2>Your Farmaish</h2>
-  <p>Tell us the song that will make your night special.</p>
-  <label for="song">Song name</label>
-  <input id="song" maxlength="100" autocomplete="off">
-  <label for="who">Your name (optional)</label>
-  <input id="who" maxlength="40">
-  <label for="table">Table number (optional)</label>
-  <input id="table" maxlength="10">
-  <p class="err" id="err" role="alert"></p>
-  <a class="btn send" id="send" href="https://wa.me/917350999954" target="_blank" rel="noopener">Send Farmaish</a>
-  <p style="margin-top:10px">WhatsApp will open. Tap <b>Send</b> there to deliver your request.</p>
-</section>
+  <header class="hero">
+    <span class="live-badge"><i aria-hidden="true"></i> Live &middot; Karaoke &middot; Instrumental</span>
+    <div class="stage"><img class="face" src="photo.jpg" width="600" height="600" fetchpriority="high" alt="Nitin Kadam holding a microphone"></div>
+    <h1>Nitin Kadam</h1>
+    <p class="group">Fusion Musical Group</p>
+    <p class="tagline">Hindi and Marathi songs of 3 generations, from 1970 till now — sung live, just for your evening.</p>
+    <div class="chips" aria-hidden="true">
+      <span>Hindi Classics</span><span>Marathi Songs</span><span>1970 &ndash; Today</span>
+    </div>
+    <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero-cta">
+      <a class="btn primary" href="#farmaish">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        Request a Song
+      </a>
+      <a class="btn ghost" href="tel:+917350999954">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call to Book
+      </a>
+    </div>
+  </header>
 
-<section class="card" id="tip" hidden>
-  <h2>Enjoyed the songs?</h2>
-  <p>If you really liked the songs, please encourage us with a tip. Thank you! Tipping is completely optional.</p>
-  <img class="qr" src="qr.jpg" alt="UPI QR code of Nitin Kadam">
-  <a class="btn solid" href="upi://pay?pa=nitten231@okhdfcbank&pn=NITIN%20KADAM&aid=uGICAgICDjOzLYQ">Tip with a UPI app</a>
-  <button class="btn" id="copy" type="button">Copy UPI ID</button>
-  <p id="copied" role="status">nitten231@okhdfcbank (NITIN KADAM)</p>
-</section>
+  <section id="farmaish" aria-labelledby="farmaish-title">
+    <span class="eyebrow">Your Farmaish</span>
+    <h2 id="farmaish-title">Tell us the song that will make your night special</h2>
+    <div class="steps" aria-hidden="true">
+      <span class="step"><b>1</b> Type the song</span>
+      <span class="step"><b>2</b> Send on WhatsApp</span>
+      <span class="step"><b>3</b> Enjoy it live</span>
+    </div>
+    <form id="farmaish-form" novalidate>
+      <label for="song">Song name</label>
+      <input id="song" name="song" maxlength="100" autocomplete="off" placeholder="e.g. Lag Ja Gale Se Phir Ye Hasin Raat Ho Na Ho" required>
+      <label for="who">Your name <span class="opt">(optional)</span></label>
+      <input id="who" name="who" maxlength="40" autocomplete="name" placeholder="So we know whose farmaish it is">
+      <label for="table">Table number <span class="opt">(optional)</span></label>
+      <input id="table" name="table" maxlength="10" inputmode="numeric" placeholder="If you are sitting at a table">
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn primary" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+        Send Farmaish on WhatsApp
+      </button>
+      <p class="hint">WhatsApp will open with your message ready — just tap <b>Send</b> there to deliver your request.</p>
+    </form>
+  </section>
 
-<section class="card" style="padding:14px">
-  <a href="card.jpg" target="_blank" rel="noopener"><img src="card.jpg" style="width:100%;border-radius:18px" alt="Fusion Musical Group card: live, karaoke and instrumental. Singer and organizer Nitin Kadam, contact 7350999954"></a>
-</section>
+  <section id="tip" hidden aria-labelledby="tip-title">
+    <span class="eyebrow">Shukriya</span>
+    <h2 id="tip-title">Enjoyed the songs?</h2>
+    <p>If you really liked the songs, please encourage us with a tip. Thank you! Tipping is completely optional.</p>
+    <div class="qr-wrap"><img class="qr" src="qr.jpg" width="700" height="786" loading="lazy" decoding="async" alt="UPI QR code of Nitin Kadam"></div>
+    <span class="upi-id">nitten231@okhdfcbank (NITIN KADAM)</span>
+    <a class="btn gold" href="upi://pay?pa=nitten231@okhdfcbank&amp;pn=NITIN%20KADAM&amp;aid=uGICAgICDjOzLYQ">Tip with a UPI app</a>
+    <button class="btn" id="copy" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span id="copy-label">Copy UPI ID</span>
+    </button>
+    <p class="copied-msg" id="copied" role="status"></p>
+  </section>
 
-<section class="card">
-  <h2>Follow our music</h2>
-  <a class="btn yt" target="_blank" rel="noopener" href="https://youtube.com/@fusionmusicalgrouppcmcmaha8283?si=BwiX_TUTeSchvJP9">YouTube</a>
-  <a class="btn fb" target="_blank" rel="noopener" href="https://www.facebook.com/share/1GCARYKdWw/">Facebook</a>
-  <a class="btn ig" target="_blank" rel="noopener" href="https://www.instagram.com/nitin123kadam?utm_source=qr&avpt=MTBwMmFtc2podW1qbg==">Instagram</a>
-</section>
+  <section aria-labelledby="card-title" style="padding:22px">
+    <h2 id="card-title" class="eyebrow" style="margin-bottom:14px">Fusion Musical Group</h2>
+    <a class="card-photo" href="card.jpg" target="_blank" rel="noopener" aria-label="View the Fusion Musical Group card full size">
+      <img src="card.jpg" width="1054" height="604" loading="lazy" decoding="async" alt="Fusion Musical Group card: live, karaoke and instrumental. Singer and organizer Nitin Kadam, contact 7350999954">
+    </a>
+    <p class="tap-hint">Tap the card to view it full size</p>
+  </section>
 
-<footer>
-  <p>Book Nitin Kadam for your event</p>
-  <a class="tel" href="tel:+917350999954">73509 99954</a>
-</footer>
+  <section aria-labelledby="follow-title">
+    <span class="eyebrow">Follow the Music</span>
+    <h2 id="follow-title">Stay connected</h2>
+    <p>New shows, songs and moments — follow Fusion Musical Group.</p>
+    <div class="social-row">
+      <a class="btn yt" target="_blank" rel="noopener" href="https://youtube.com/@fusionmusicalgrouppcmcmaha8283?si=BwiX_TUTeSchvJP9">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2s-.2-1.5-.9-2.1c-.8-.9-1.8-.9-2.2-1C16.8 4 12 4 12 4s-4.8 0-7.9.1c-.4.1-1.4.1-2.2 1-.7.6-.9 2.1-.9 2.1S.8 9 .8 12s.2 4.8.2 4.8.2 1.5.9 2.1c.8.9 1.9 1 2.4 1.1 1.7.2 7.7.2 7.7.2s4.8 0 7.9-.1c.4-.1 1.4-.1 2.2-1 .7-.6.9-2.1.9-2.1s.2-2.8.2-4.8S23 7.2 23 7.2zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg>
+        YouTube
+      </a>
+      <a class="btn fb" target="_blank" rel="noopener" href="https://www.facebook.com/share/1GCARYKdWw/">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg>
+        Facebook
+      </a>
+      <a class="btn ig" target="_blank" rel="noopener" href="https://www.instagram.com/nitin123kadam?utm_source=qr&amp;avpt=MTBwMmFtc2podW1qbg==">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor" stroke="none"/></svg>
+        Instagram
+      </a>
+    </div>
+  </section>
+
+  <footer aria-labelledby="book-title">
+    <span class="eyebrow">Bookings Open</span>
+    <h2 id="book-title">Book Nitin Kadam for your event</h2>
+    <p>Live shows, karaoke and instrumental — for your special evening.</p>
+    <a class="tel" href="tel:+917350999954">73509 99954</a>
+    <a class="btn gold" href="tel:+917350999954">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+  </footer>
+
 </main>
-<nav>
-  <a class="main" href="#farmaish">Request a song</a>
-  <a href="tel:+917350999954">Call</a>
-  <a href="https://wa.me/917350999954" target="_blank" rel="noopener">WhatsApp</a>
+
+<nav aria-label="Quick actions">
+  <a class="main" href="#farmaish">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    Request a song
+  </a>
+  <a href="tel:+917350999954">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+  <a href="https://wa.me/917350999954" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+    WhatsApp
+  </a>
 </nav>
+
 <script>
 const $ = id => document.getElementById(id);
-$('send').addEventListener('click', e => {
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+$('farmaish-form').addEventListener('submit', e => {
+  e.preventDefault();
   const song = $('song').value.trim();
   if (!song) {
-    e.preventDefault();
     $('err').textContent = 'Please type the song name first.';
+    $('song').classList.remove('shake');
+    void $('song').offsetWidth; /* restart animation */
+    $('song').classList.add('shake');
     $('song').focus();
     return;
   }
@@ -120,25 +363,41 @@ $('send').addEventListener('click', e => {
   const who = $('who').value.trim(), table = $('table').value.trim();
   if (who) msg += `\nName: ${who}`;
   if (table) msg += `\nTable: ${table}`;
-  $('send').href = 'https://wa.me/917350999954?text=' + encodeURIComponent(msg);
-  $('tip').hidden = false;
+  window.open('https://wa.me/917350999954?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  const tip = $('tip');
+  tip.hidden = false;
+  tip.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
 });
+
 $('copy').addEventListener('click', async () => {
+  const label = $('copy-label'), note = $('copied');
+  const done = text => {
+    label.textContent = 'Copied';
+    note.textContent = text;
+    setTimeout(() => { label.textContent = 'Copy UPI ID'; note.textContent = ''; }, 2500);
+  };
   try {
     await navigator.clipboard.writeText('nitten231@okhdfcbank');
-    $('copied').textContent = 'UPI ID copied';
+    done('UPI ID copied — thank you!');
   } catch {
-    $('copied').textContent = 'Press and hold to copy: nitten231@okhdfcbank';
+    const ta = document.createElement('textarea');
+    ta.value = 'nitten231@okhdfcbank';
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done('UPI ID copied — thank you!'); }
+    catch { note.textContent = 'Press and hold to copy: nitten231@okhdfcbank'; }
+    ta.remove();
   }
 });
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+
+if ('IntersectionObserver' in window && !reduced) {
   const io = new IntersectionObserver(list => list.forEach(x => {
     if (x.isIntersecting) { x.target.classList.add('show'); io.unobserve(x.target); }
   }), { threshold: 0.08 });
-  document.querySelectorAll('section, footer').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  document.querySelectorAll('section, footer, .hero').forEach(el => { el.classList.add('reveal'); io.observe(el); });
   addEventListener('scroll', () => {
     const max = document.documentElement.scrollHeight - innerHeight;
-    document.body.style.setProperty('--zoom', 1 + 0.15 * (max > 0 ? scrollY / max : 0));
+    document.body.style.setProperty('--zoom', 1 + 0.10 * (max > 0 ? scrollY / max : 0));
   }, { passive: true });
 }
 </script>
